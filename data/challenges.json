@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "built_at": "2026-11-29T14:18:14",
+ "built_at": "2026-11-29T20:18:31",
  "season": 2026,
  "current_week": 12,
  "teams": [
@@ -6722,13 +6722,10 @@
    "completeness": {
     "season": 2026,
     "week": 12,
-    "have": 11,
+    "have": 14,
     "scheduled": 16,
     "missing": [
      "LV@CLE",
-     "WAS@ARI",
-     "SEA@SF",
-     "NE@LAC",
      "CAR@TB"
     ],
     "status": "partial"
@@ -6770,9 +6767,88 @@
    "projected": null,
    "actual": [
     {
+     "slot": 6,
+     "team": "Papa's playmakers",
+     "value": 30.87,
+     "parts": [
+      {
+       "name": "Steelers",
+       "pos": "DEF",
+       "v": 20.96,
+       "proj": 13.04,
+       "act": 34.0
+      },
+      {
+       "name": "Javonte Williams",
+       "pos": "RB",
+       "v": 14.71,
+       "proj": 19.29,
+       "act": 34.0
+      },
+      {
+       "name": "Chimere Dike",
+       "pos": "WR",
+       "v": 4.91,
+       "proj": 10.09,
+       "act": 15.0
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "pos": "WR",
+       "v": 4.8,
+       "proj": 24.2,
+       "act": 29.0
+      },
+      {
+       "name": "Cam Little",
+       "pos": "K",
+       "v": 3.93,
+       "proj": 11.07,
+       "act": 15.0
+      },
+      {
+       "name": "Travis Kelce",
+       "pos": "TE",
+       "v": 1.97,
+       "proj": 9.03,
+       "act": 11.0
+      },
+      {
+       "name": "Amon-Ra St. Brown",
+       "pos": "WR",
+       "v": 1.79,
+       "proj": 20.21,
+       "act": 22.0
+      },
+      {
+       "name": "Jadarian Price",
+       "pos": "RB",
+       "v": -5.1,
+       "proj": 8.1,
+       "act": 3.0
+      },
+      {
+       "name": "Jaylen Warren",
+       "pos": "RB",
+       "v": -6.98,
+       "proj": 11.98,
+       "act": 5.0
+      },
+      {
+       "name": "Jordan Love",
+       "pos": "QB",
+       "v": -10.12,
+       "proj": 15.12,
+       "act": 5.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 1
+    },
+    {
      "slot": 8,
      "team": "Likely Cooked",
-     "value": -17.78,
+     "value": 18.22,
      "parts": [
       {
        "name": "D'Andre Swift",
@@ -6787,6 +6863,20 @@
        "v": 8.72,
        "proj": 19.28,
        "act": 28.0
+      },
+      {
+       "name": "Ollie Gordon II",
+       "pos": "RB",
+       "v": 4.94,
+       "proj": 12.06,
+       "act": 17.0
+      },
+      {
+       "name": "Drake London",
+       "pos": "WR",
+       "v": 3.03,
+       "proj": 13.97,
+       "act": 17.0
       },
       {
        "name": "James Cook",
@@ -6812,104 +6902,90 @@
       {
        "name": "Texans",
        "pos": "DEF",
-       "v": -3.96,
+       "v": -1.96,
        "proj": 12.96,
-       "act": 9.0
-      },
-      {
-       "name": "Ollie Gordon II",
-       "pos": "RB",
-       "v": -5.06,
-       "proj": 12.06,
-       "act": 7.0
+       "act": 11.0
       },
       {
        "name": "Justin Jefferson",
        "pos": "WR",
-       "v": -9.18,
+       "v": -3.18,
        "proj": 18.18,
-       "act": 9.0
+       "act": 15.0
       },
       {
-       "name": "Drake London",
-       "pos": "WR",
-       "v": -10.97,
-       "proj": 13.97,
-       "act": 3.0
-      }
-     ],
-     "source": "assumed",
-     "rank": 1
-    },
-    {
-     "slot": 6,
-     "team": "Papa's playmakers",
-     "value": -21.06,
-     "parts": [
-      {
-       "name": "Steelers",
-       "pos": "DEF",
-       "v": 20.96,
-       "proj": 13.04,
-       "act": 34.0
-      },
-      {
-       "name": "Javonte Williams",
-       "pos": "RB",
-       "v": 14.71,
-       "proj": 19.29,
-       "act": 34.0
-      },
-      {
-       "name": "Travis Kelce",
+       "name": "Isaiah Likely",
        "pos": "TE",
-       "v": 1.97,
-       "proj": 9.03,
-       "act": 11.0
-      },
-      {
-       "name": "Amon-Ra St. Brown",
-       "pos": "WR",
-       "v": 1.79,
-       "proj": 20.21,
-       "act": 22.0
-      },
-      {
-       "name": "Chimere Dike",
-       "pos": "WR",
-       "v": -3.09,
-       "proj": 10.09,
-       "act": 7.0
-      },
-      {
-       "name": "Jaylen Warren",
-       "pos": "RB",
-       "v": -6.98,
-       "proj": 11.98,
-       "act": 5.0
-      },
-      {
-       "name": "Cam Little",
-       "pos": "K",
-       "v": -8.07,
-       "proj": 11.07,
-       "act": 3.0
-      },
-      {
-       "name": "Jordan Love",
-       "pos": "QB",
-       "v": -10.12,
-       "proj": 15.12,
-       "act": 5.0
+       "v": -10.24,
+       "proj": 14.24,
+       "act": 4.0
       }
      ],
      "source": "assumed",
      "rank": 2
     },
     {
+     "slot": 12,
+     "team": "Mr. Flapjack",
+     "value": 7.68,
+     "parts": [
+      {
+       "name": "Rhamondre Stevenson",
+       "pos": "RB",
+       "v": 27.73,
+       "proj": 14.27,
+       "act": 42.0
+      },
+      {
+       "name": "BAL DEF",
+       "pos": "DEF",
+       "v": 9.73,
+       "proj": 9.27,
+       "act": 19.0
+      },
+      {
+       "name": "Omarion Hampton",
+       "pos": "RB",
+       "v": 8.56,
+       "proj": 11.44,
+       "act": 20.0
+      },
+      {
+       "name": "Deebo Samuel Sr.",
+       "pos": "WR",
+       "v": 7.57,
+       "proj": 8.43,
+       "act": 16.0
+      },
+      {
+       "name": "Evan McPherson",
+       "pos": "K",
+       "v": -0.67,
+       "proj": 9.67,
+       "act": 9.0
+      },
+      {
+       "name": "Josh Downs",
+       "pos": "WR",
+       "v": -4.32,
+       "proj": 6.32,
+       "act": 2.0
+      },
+      {
+       "name": "Jayden Daniels",
+       "pos": "QB",
+       "v": -16.01,
+       "proj": 21.01,
+       "act": 5.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 3
+    },
+    {
      "slot": 3,
      "team": "Gotta Go Fast",
-     "value": -22.77,
+     "value": 7.36,
      "parts": [
       {
        "name": "Jahmyr Gibbs",
@@ -6926,6 +7002,27 @@
        "act": 29.0
       },
       {
+       "name": "Stefon Diggs",
+       "pos": "WR",
+       "v": 0.4,
+       "proj": 12.6,
+       "act": 13.0
+      },
+      {
+       "name": "Travis Etienne Jr.",
+       "pos": "RB",
+       "v": -1.03,
+       "proj": 12.03,
+       "act": 11.0
+      },
+      {
+       "name": "Joe Burrow",
+       "pos": "QB",
+       "v": -1.76,
+       "proj": 20.76,
+       "act": 19.0
+      },
+      {
        "name": "George Pickens",
        "pos": "WR",
        "v": -2.71,
@@ -6933,83 +7030,25 @@
        "act": 11.0
       },
       {
-       "name": "Travis Etienne Jr.",
-       "pos": "RB",
-       "v": -7.03,
-       "proj": 12.03,
-       "act": 5.0
-      },
-      {
-       "name": "Joe Burrow",
-       "pos": "QB",
-       "v": -7.76,
-       "proj": 20.76,
-       "act": 13.0
+       "name": "Mike Gesicki",
+       "pos": "TE",
+       "v": -6.66,
+       "proj": 8.66,
+       "act": 2.0
       },
       {
        "name": "Jaguars",
        "pos": "DEF",
-       "v": -7.89,
+       "v": -6.89,
        "proj": 16.89,
-       "act": 9.0
+       "act": 10.0
       },
       {
        "name": "Will Reichard",
        "pos": "K",
-       "v": -9.16,
+       "v": -7.16,
        "proj": 11.16,
-       "act": 2.0
-      }
-     ],
-     "source": "assumed",
-     "rank": 3
-    },
-    {
-     "slot": 7,
-     "team": "The Brockness Monster",
-     "value": -23.58,
-     "parts": [
-      {
-       "name": "DeVonta Smith",
-       "pos": "WR",
-       "v": 34.85,
-       "proj": 13.15,
-       "act": 48.0
-      },
-      {
-       "name": "Kyren Williams",
-       "pos": "RB",
-       "v": 1.56,
-       "proj": 13.44,
-       "act": 15.0
-      },
-      {
-       "name": "Emmett Johnson",
-       "pos": "RB",
-       "v": 0.83,
-       "proj": 18.17,
-       "act": 19.0
-      },
-      {
-       "name": "Packers",
-       "pos": "DEF",
-       "v": -2.73,
-       "proj": 10.73,
-       "act": 8.0
-      },
-      {
-       "name": "Tony Pollard",
-       "pos": "RB",
-       "v": -7.65,
-       "proj": 12.65,
-       "act": 5.0
-      },
-      {
-       "name": "Patrick Mahomes",
-       "pos": "QB",
-       "v": -9.33,
-       "proj": 15.33,
-       "act": 6.0
+       "act": 4.0
       }
      ],
      "source": "assumed",
@@ -7018,14 +7057,14 @@
     {
      "slot": 5,
      "team": "Enstrouded",
-     "value": -42.56,
+     "value": 6.56,
      "parts": [
       {
        "name": "Jonathan Taylor",
        "pos": "RB",
-       "v": 9.53,
+       "v": 17.53,
        "proj": 15.47,
-       "act": 25.0
+       "act": 33.0
       },
       {
        "name": "Adonai Mitchell",
@@ -7033,6 +7072,20 @@
        "v": 8.55,
        "proj": 8.45,
        "act": 17.0
+      },
+      {
+       "name": "Ka'imi Fairbairn",
+       "pos": "K",
+       "v": 5.73,
+       "proj": 11.27,
+       "act": 17.0
+      },
+      {
+       "name": "C.J. Stroud",
+       "pos": "QB",
+       "v": 2.82,
+       "proj": 21.18,
+       "act": 24.0
       },
       {
        "name": "Sam LaPorta",
@@ -7049,41 +7102,178 @@
        "act": 12.0
       },
       {
-       "name": "Ka'imi Fairbairn",
-       "pos": "K",
-       "v": -3.27,
-       "proj": 11.27,
-       "act": 8.0
+       "name": "Antonio Williams",
+       "pos": "WR",
+       "v": -2.08,
+       "proj": 9.08,
+       "act": 7.0
       },
       {
        "name": "Malik Nabers",
        "pos": "WR",
-       "v": -6.59,
+       "v": -3.59,
        "proj": 15.59,
-       "act": 9.0
+       "act": 12.0
       },
       {
        "name": "Chase Brown",
        "pos": "RB",
-       "v": -12.04,
+       "v": -10.04,
        "proj": 13.04,
-       "act": 1.0
-      },
-      {
-       "name": "C.J. Stroud",
-       "pos": "QB",
-       "v": -17.18,
-       "proj": 21.18,
-       "act": 4.0
+       "act": 3.0
       }
      ],
      "source": "assumed",
      "rank": 5
     },
     {
+     "slot": 11,
+     "team": "angryBIRDS",
+     "value": 3.62,
+     "parts": [
+      {
+       "name": "Rome Odunze",
+       "pos": "WR",
+       "v": 16.08,
+       "proj": 11.92,
+       "act": 28.0
+      },
+      {
+       "name": "Chris Olave",
+       "pos": "WR",
+       "v": 5.71,
+       "proj": 15.29,
+       "act": 21.0
+      },
+      {
+       "name": "DK Metcalf",
+       "pos": "WR",
+       "v": 5.41,
+       "proj": 6.59,
+       "act": 12.0
+      },
+      {
+       "name": "Commanders",
+       "pos": "DEF",
+       "v": 4.2,
+       "proj": 17.8,
+       "act": 22.0
+      },
+      {
+       "name": "Aaron Jones Sr.",
+       "pos": "RB",
+       "v": 3.17,
+       "proj": 10.83,
+       "act": 14.0
+      },
+      {
+       "name": "Tyler Warren",
+       "pos": "TE",
+       "v": 2.39,
+       "proj": 9.61,
+       "act": 12.0
+      },
+      {
+       "name": "Tyler Bass",
+       "pos": "K",
+       "v": 1.74,
+       "proj": 9.26,
+       "act": 11.0
+      },
+      {
+       "name": "Derrick Henry",
+       "pos": "RB",
+       "v": -3.51,
+       "proj": 12.51,
+       "act": 9.0
+      },
+      {
+       "name": "Bo Nix",
+       "pos": "QB",
+       "v": -17.79,
+       "proj": 12.79,
+       "act": -5.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 6
+    },
+    {
+     "slot": 7,
+     "team": "The Brockness Monster",
+     "value": 3.58,
+     "parts": [
+      {
+       "name": "DeVonta Smith",
+       "pos": "WR",
+       "v": 34.85,
+       "proj": 13.15,
+       "act": 48.0
+      },
+      {
+       "name": "Kyren Williams",
+       "pos": "RB",
+       "v": 1.56,
+       "proj": 13.44,
+       "act": 15.0
+      },
+      {
+       "name": "George Kittle",
+       "pos": "TE",
+       "v": 1.1,
+       "proj": 11.9,
+       "act": 13.0
+      },
+      {
+       "name": "Emmett Johnson",
+       "pos": "RB",
+       "v": 0.83,
+       "proj": 18.17,
+       "act": 19.0
+      },
+      {
+       "name": "Tony Pollard",
+       "pos": "RB",
+       "v": 0.35,
+       "proj": 12.65,
+       "act": 13.0
+      },
+      {
+       "name": "Packers",
+       "pos": "DEF",
+       "v": -2.73,
+       "proj": 10.73,
+       "act": 8.0
+      },
+      {
+       "name": "Ladd McConkey",
+       "pos": "WR",
+       "v": -6.74,
+       "proj": 11.74,
+       "act": 5.0
+      },
+      {
+       "name": "Mike Evans",
+       "pos": "WR",
+       "v": -8.51,
+       "proj": 13.51,
+       "act": 5.0
+      },
+      {
+       "name": "Patrick Mahomes",
+       "pos": "QB",
+       "v": -9.33,
+       "proj": 15.33,
+       "act": 6.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 7
+    },
+    {
      "slot": 10,
      "team": "Trade the team away",
-     "value": -50.65,
+     "value": -15.6,
      "parts": [
       {
        "name": "Chiefs",
@@ -7100,6 +7290,27 @@
        "act": 21.0
       },
       {
+       "name": "Nico Collins",
+       "pos": "WR",
+       "v": 0.5,
+       "proj": 16.5,
+       "act": 17.0
+      },
+      {
+       "name": "Jakobi Meyers",
+       "pos": "WR",
+       "v": -0.09,
+       "proj": 12.09,
+       "act": 12.0
+      },
+      {
+       "name": "Trevor Lawrence",
+       "pos": "QB",
+       "v": -1.74,
+       "proj": 17.74,
+       "act": 16.0
+      },
+      {
        "name": "Brandon Aubrey",
        "pos": "K",
        "v": -2.32,
@@ -7107,41 +7318,27 @@
        "act": 9.0
       },
       {
-       "name": "Jakobi Meyers",
-       "pos": "WR",
-       "v": -6.09,
-       "proj": 12.09,
-       "act": 6.0
+       "name": "Alvin Kamara",
+       "pos": "RB",
+       "v": -4.76,
+       "proj": 6.76,
+       "act": 2.0
       },
       {
        "name": "Cam Skattebo",
        "pos": "RB",
-       "v": -11.67,
+       "v": -7.67,
        "proj": 14.67,
-       "act": 3.0
-      },
-      {
-       "name": "Trevor Lawrence",
-       "pos": "QB",
-       "v": -11.74,
-       "proj": 17.74,
-       "act": 6.0
-      },
-      {
-       "name": "Nico Collins",
-       "pos": "WR",
-       "v": -12.5,
-       "proj": 16.5,
-       "act": 4.0
+       "act": 7.0
       }
      ],
      "source": "assumed",
-     "rank": 6
+     "rank": 8
     },
     {
      "slot": 4,
      "team": "Broad Street Bullies",
-     "value": -66.3,
+     "value": -25.28,
      "parts": [
       {
        "name": "Rams",
@@ -7151,6 +7348,27 @@
        "act": 18.0
       },
       {
+       "name": "Tyler Allgeier",
+       "pos": "RB",
+       "v": 6.4,
+       "proj": 9.6,
+       "act": 16.0
+      },
+      {
+       "name": "Jason Sanders",
+       "pos": "K",
+       "v": 3.15,
+       "proj": 8.85,
+       "act": 12.0
+      },
+      {
+       "name": "Dalton Schultz",
+       "pos": "TE",
+       "v": 2.43,
+       "proj": 8.57,
+       "act": 11.0
+      },
+      {
        "name": "Audric Estime",
        "pos": "RB",
        "v": 0.84,
@@ -7158,11 +7376,11 @@
        "act": 2.0
       },
       {
-       "name": "Jason Sanders",
-       "pos": "K",
-       "v": -4.85,
-       "proj": 8.85,
-       "act": 4.0
+       "name": "Caleb Douglas",
+       "pos": "WR",
+       "v": -1.69,
+       "proj": 8.69,
+       "act": 7.0
       },
       {
        "name": "Matthew Stafford",
@@ -7180,145 +7398,34 @@
       }
      ],
      "source": "assumed",
-     "rank": 7
-    },
-    {
-     "slot": 11,
-     "team": "angryBIRDS",
-     "value": -77.03,
-     "parts": [
-      {
-       "name": "Rome Odunze",
-       "pos": "WR",
-       "v": 16.08,
-       "proj": 11.92,
-       "act": 28.0
-      },
-      {
-       "name": "Tyler Bass",
-       "pos": "K",
-       "v": 1.74,
-       "proj": 9.26,
-       "act": 11.0
-      },
-      {
-       "name": "Tyler Warren",
-       "pos": "TE",
-       "v": -5.61,
-       "proj": 9.61,
-       "act": 4.0
-      },
-      {
-       "name": "Aaron Jones Sr.",
-       "pos": "RB",
-       "v": -6.83,
-       "proj": 10.83,
-       "act": 4.0
-      },
-      {
-       "name": "Malik Washington",
-       "pos": "WR",
-       "v": -8.19,
-       "proj": 11.19,
-       "act": 3.0
-      },
-      {
-       "name": "Derrick Henry",
-       "pos": "RB",
-       "v": -10.51,
-       "proj": 12.51,
-       "act": 2.0
-      },
-      {
-       "name": "Chris Olave",
-       "pos": "WR",
-       "v": -14.29,
-       "proj": 15.29,
-       "act": 1.0
-      },
-      {
-       "name": "Bo Nix",
-       "pos": "QB",
-       "v": -17.79,
-       "proj": 12.79,
-       "act": -5.0
-      }
-     ],
-     "source": "assumed",
-     "rank": 8
-    },
-    {
-     "slot": 2,
-     "team": "One Mo Time For Igoe",
-     "value": -78.84,
-     "parts": [
-      {
-       "name": "Dak Prescott",
-       "pos": "QB",
-       "v": 2.87,
-       "proj": 20.13,
-       "act": 23.0
-      },
-      {
-       "name": "DAL DEF",
-       "pos": "DEF",
-       "v": -7.89,
-       "proj": 15.89,
-       "act": 8.0
-      },
-      {
-       "name": "Luther Burden",
-       "pos": "WR",
-       "v": -8.33,
-       "proj": 15.33,
-       "act": 7.0
-      }
-     ],
-     "source": "assumed",
      "rank": 9
-    },
-    {
-     "slot": 12,
-     "team": "Mr. Flapjack",
-     "value": -84.25,
-     "parts": [
-      {
-       "name": "BAL DEF",
-       "pos": "DEF",
-       "v": 5.73,
-       "proj": 9.27,
-       "act": 15.0
-      },
-      {
-       "name": "Brenton Strange",
-       "pos": "TE",
-       "v": -1.92,
-       "proj": 10.92,
-       "act": 9.0
-      },
-      {
-       "name": "Josh Downs",
-       "pos": "WR",
-       "v": -4.32,
-       "proj": 6.32,
-       "act": 2.0
-      },
-      {
-       "name": "Evan McPherson",
-       "pos": "K",
-       "v": -4.67,
-       "proj": 9.67,
-       "act": 5.0
-      }
-     ],
-     "source": "assumed",
-     "rank": 10
     },
     {
      "slot": 1,
      "team": "Always the McBridesmaid",
-     "value": -85.33,
+     "value": -34.19,
      "parts": [
+      {
+       "name": "Carnell Tate",
+       "pos": "WR",
+       "v": 12.44,
+       "proj": 11.56,
+       "act": 24.0
+      },
+      {
+       "name": "Bijan Robinson",
+       "pos": "RB",
+       "v": 7.71,
+       "proj": 19.29,
+       "act": 27.0
+      },
+      {
+       "name": "Trey McBride",
+       "pos": "TE",
+       "v": 3.64,
+       "proj": 14.36,
+       "act": 18.0
+      },
       {
        "name": "Jake Bates",
        "pos": "K",
@@ -7327,25 +7434,11 @@
        "act": 10.0
       },
       {
-       "name": "Bijan Robinson",
-       "pos": "RB",
-       "v": -4.29,
-       "proj": 19.29,
-       "act": 15.0
-      },
-      {
-       "name": "Carnell Tate",
-       "pos": "WR",
-       "v": -5.56,
-       "proj": 11.56,
-       "act": 6.0
-      },
-      {
        "name": "Michael Penix Jr.",
        "pos": "QB",
-       "v": -7.6,
+       "v": -6.6,
        "proj": 9.6,
-       "act": 2.0
+       "act": 3.0
       },
       {
        "name": "Rashee Rice",
@@ -7355,41 +7448,55 @@
        "act": 3.0
       },
       {
+       "name": "Breece Hall",
+       "pos": "RB",
+       "v": -10.35,
+       "proj": 12.35,
+       "act": 2.0
+      },
+      {
        "name": "Matthew Golden",
        "pos": "WR",
        "v": -11.52,
        "proj": 15.52,
        "act": 4.0
-      },
-      {
-       "name": "Breece Hall",
-       "pos": "RB",
-       "v": -12.35,
-       "proj": 12.35,
-       "act": 0.0
       }
      ],
      "source": "assumed",
-     "rank": 11
+     "rank": 10
     },
     {
      "slot": 9,
      "team": "Bronny James",
-     "value": -92.91,
+     "value": -40.92,
      "parts": [
+      {
+       "name": "Zay Flowers",
+       "pos": "WR",
+       "v": 9.09,
+       "proj": 15.91,
+       "act": 25.0
+      },
       {
        "name": "T.J. Hockenson",
        "pos": "TE",
-       "v": 0.46,
+       "v": 7.46,
        "proj": 10.54,
-       "act": 11.0
+       "act": 18.0
       },
       {
        "name": "Spencer Shrader",
        "pos": "K",
-       "v": -0.84,
+       "v": 5.16,
        "proj": 8.84,
-       "act": 8.0
+       "act": 14.0
+      },
+      {
+       "name": "MIN DEF",
+       "pos": "DEF",
+       "v": 3.58,
+       "proj": 15.42,
+       "act": 19.0
       },
       {
        "name": "Jonah Coleman",
@@ -7397,13 +7504,6 @@
        "v": -3.73,
        "proj": 17.73,
        "act": 14.0
-      },
-      {
-       "name": "MIN DEF",
-       "pos": "DEF",
-       "v": -4.42,
-       "proj": 15.42,
-       "act": 11.0
       },
       {
        "name": "Jordyn Tyson",
@@ -7415,9 +7515,9 @@
       {
        "name": "Garrett Wilson",
        "pos": "WR",
-       "v": -10.72,
+       "v": -4.72,
        "proj": 15.72,
-       "act": 5.0
+       "act": 11.0
       },
       {
        "name": "Saquon Barkley",
@@ -7435,6 +7535,50 @@
       }
      ],
      "source": "assumed",
+     "rank": 11
+    },
+    {
+     "slot": 2,
+     "team": "One Mo Time For Igoe",
+     "value": -53.65,
+     "parts": [
+      {
+       "name": "Dak Prescott",
+       "pos": "QB",
+       "v": 2.87,
+       "proj": 20.13,
+       "act": 23.0
+      },
+      {
+       "name": "Christian McCaffrey",
+       "pos": "RB",
+       "v": 1.8,
+       "proj": 16.2,
+       "act": 18.0
+      },
+      {
+       "name": "Jason Myers",
+       "pos": "K",
+       "v": -3.54,
+       "proj": 9.54,
+       "act": 6.0
+      },
+      {
+       "name": "DAL DEF",
+       "pos": "DEF",
+       "v": -7.89,
+       "proj": 15.89,
+       "act": 8.0
+      },
+      {
+       "name": "Luther Burden",
+       "pos": "WR",
+       "v": -8.33,
+       "proj": 15.33,
+       "act": 7.0
+      }
+     ],
+     "source": "assumed",
      "rank": 12
     }
    ],
@@ -7442,85 +7586,85 @@
     {
      "slot": 1,
      "team": "Always the McBridesmaid",
-     "proj": 125.33,
-     "act": 40.0,
+     "proj": 125.19,
+     "act": 91.0,
      "opp": 12
     },
     {
      "slot": 2,
      "team": "One Mo Time For Igoe",
-     "proj": 116.84,
-     "act": 38.0,
+     "proj": 115.65,
+     "act": 62.0,
      "opp": 11
     },
     {
      "slot": 3,
      "team": "Gotta Go Fast",
-     "proj": 142.77,
-     "act": 120.0,
+     "proj": 142.64,
+     "act": 150.0,
      "opp": 8
     },
     {
      "slot": 4,
      "team": "Broad Street Bullies",
-     "proj": 94.3,
-     "act": 28.0,
+     "proj": 95.28,
+     "act": 70.0,
      "opp": 6
     },
     {
      "slot": 5,
      "team": "Enstrouded",
-     "proj": 132.56,
-     "act": 90.0,
+     "proj": 132.44,
+     "act": 139.0,
      "opp": 9
     },
     {
      "slot": 6,
      "team": "Papa's playmakers",
-     "proj": 142.06,
-     "act": 121.0,
+     "proj": 142.13,
+     "act": 173.0,
      "opp": 4
     },
     {
      "slot": 7,
      "team": "The Brockness Monster",
-     "proj": 124.58,
-     "act": 101.0,
+     "proj": 128.42,
+     "act": 132.0,
      "opp": 10
     },
     {
      "slot": 8,
      "team": "Likely Cooked",
      "proj": 143.78,
-     "act": 126.0,
+     "act": 162.0,
      "opp": 3
     },
     {
      "slot": 9,
      "team": "Bronny James",
-     "proj": 148.91,
-     "act": 56.0,
+     "proj": 148.92,
+     "act": 108.0,
      "opp": 5
     },
     {
      "slot": 10,
      "team": "Trade the team away",
-     "proj": 115.65,
-     "act": 65.0,
+     "proj": 115.6,
+     "act": 100.0,
      "opp": 7
     },
     {
      "slot": 11,
      "team": "angryBIRDS",
-     "proj": 125.03,
-     "act": 48.0,
+     "proj": 120.38,
+     "act": 124.0,
      "opp": 2
     },
     {
      "slot": 12,
      "team": "Mr. Flapjack",
-     "proj": 115.25,
-     "act": 31.0,
+     "proj": 105.32,
+     "act": 113.0,
      "opp": 1
     }
    ],
