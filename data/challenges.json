@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "built_at": "2026-12-03T20:19:36",
+ "built_at": "2026-12-06T17:18:19",
  "season": 2026,
  "current_week": 13,
  "teams": [
@@ -7750,20 +7750,9 @@
    "completeness": {
     "season": 2026,
     "week": 13,
-    "have": 1,
+    "have": 12,
     "scheduled": 14,
     "missing": [
-     "DET@ATL",
-     "JAX@CHI",
-     "CIN@CLE",
-     "GB@NO",
-     "SF@NYG",
-     "LAC@TB",
-     "WAS@TEN",
-     "PHI@ARI",
-     "MIA@DEN",
-     "CAR@MIN",
-     "BUF@NE",
      "HOU@PIT",
      "DAL@SEA"
     ],
@@ -7804,90 +7793,148 @@
    "roster_mismatch": [],
    "lineup_error": "captured 2026-11-14, before week 13 began (2026-11-30 was week 12's last game) -- so it describes an earlier week than the one it is labelled with",
    "projected": null,
-   "actual": [],
+   "actual": [
+    {
+     "slot": 9,
+     "team": "Bronny James",
+     "value": 100.0,
+     "parts": [
+      {
+       "name": "started",
+       "pos": "",
+       "v": 74.0
+      },
+      {
+       "name": "best available",
+       "pos": "",
+       "v": 74.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 1
+    },
+    {
+     "slot": 3,
+     "team": "Gotta Go Fast",
+     "value": 84.4,
+     "parts": [
+      {
+       "name": "started",
+       "pos": "",
+       "v": 81.0
+      },
+      {
+       "name": "best available",
+       "pos": "",
+       "v": 96.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 2
+    },
+    {
+     "slot": 7,
+     "team": "The Brockness Monster",
+     "value": 81.5,
+     "parts": [
+      {
+       "name": "started",
+       "pos": "",
+       "v": 97.0
+      },
+      {
+       "name": "best available",
+       "pos": "",
+       "v": 119.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 3
+    }
+   ],
    "totals": [
     {
      "slot": 1,
      "team": "Always the McBridesmaid",
-     "proj": 126.9,
-     "act": 0.0,
+     "proj": 113.23,
+     "act": 125.0,
      "opp": 10
     },
     {
      "slot": 2,
      "team": "One Mo Time For Igoe",
-     "proj": 99.87,
-     "act": 0.0,
+     "proj": 100.36,
+     "act": 75.0,
      "opp": 8
     },
     {
      "slot": 3,
      "team": "Gotta Go Fast",
-     "proj": 147.0,
-     "act": 0.0,
+     "proj": 140.61,
+     "act": 81.0,
      "opp": 5
     },
     {
      "slot": 4,
      "team": "Broad Street Bullies",
-     "proj": 81.3,
-     "act": 0.0,
+     "proj": 82.22,
+     "act": 89.0,
      "opp": 12
     },
     {
      "slot": 5,
      "team": "Enstrouded",
-     "proj": 127.13,
-     "act": 0.0,
+     "proj": 127.73,
+     "act": 70.0,
      "opp": 3
     },
     {
      "slot": 6,
      "team": "Papa's playmakers",
-     "proj": 150.4,
-     "act": 0.0,
+     "proj": 134.96,
+     "act": 50.0,
      "opp": 11
     },
     {
      "slot": 7,
      "team": "The Brockness Monster",
-     "proj": 123.98,
-     "act": 2.0,
+     "proj": 128.33,
+     "act": 97.0,
      "opp": 9
     },
     {
      "slot": 8,
      "team": "Likely Cooked",
-     "proj": 140.72,
-     "act": 0.0,
+     "proj": 140.47,
+     "act": 103.0,
      "opp": 2
     },
     {
      "slot": 9,
      "team": "Bronny James",
-     "proj": 123.9,
-     "act": 0.0,
+     "proj": 122.2,
+     "act": 74.0,
      "opp": 7
     },
     {
      "slot": 10,
      "team": "Trade the team away",
-     "proj": 110.82,
-     "act": 1.0,
+     "proj": 102.84,
+     "act": 70.0,
      "opp": 1
     },
     {
      "slot": 11,
      "team": "angryBIRDS",
-     "proj": 104.53,
-     "act": 0.0,
+     "proj": 107.01,
+     "act": 55.0,
      "opp": 6
     },
     {
      "slot": 12,
      "team": "Mr. Flapjack",
-     "proj": 104.6,
-     "act": 0.0,
+     "proj": 93.35,
+     "act": 70.0,
      "opp": 4
     }
    ],
