@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "built_at": "2026-12-06T17:18:19",
+ "built_at": "2026-12-06T23:18:18",
  "season": 2026,
  "current_week": 13,
  "teams": [
@@ -7750,10 +7750,9 @@
    "completeness": {
     "season": 2026,
     "week": 13,
-    "have": 12,
+    "have": 13,
     "scheduled": 14,
     "missing": [
-     "HOU@PIT",
      "DAL@SEA"
     ],
     "status": "partial"
@@ -7795,6 +7794,25 @@
    "projected": null,
    "actual": [
     {
+     "slot": 8,
+     "team": "Likely Cooked",
+     "value": 100.0,
+     "parts": [
+      {
+       "name": "started",
+       "pos": "",
+       "v": 150.0
+      },
+      {
+       "name": "best available",
+       "pos": "",
+       "v": 150.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 1
+    },
+    {
      "slot": 9,
      "team": "Bronny James",
      "value": 100.0,
@@ -7802,54 +7820,73 @@
       {
        "name": "started",
        "pos": "",
-       "v": 74.0
+       "v": 123.0
       },
       {
        "name": "best available",
        "pos": "",
-       "v": 74.0
+       "v": 123.0
       }
      ],
      "source": "assumed",
      "rank": 1
     },
     {
-     "slot": 3,
-     "team": "Gotta Go Fast",
-     "value": 84.4,
+     "slot": 5,
+     "team": "Enstrouded",
+     "value": 98.1,
      "parts": [
       {
        "name": "started",
        "pos": "",
-       "v": 81.0
+       "v": 102.0
       },
       {
        "name": "best available",
        "pos": "",
-       "v": 96.0
-      }
-     ],
-     "source": "assumed",
-     "rank": 2
-    },
-    {
-     "slot": 7,
-     "team": "The Brockness Monster",
-     "value": 81.5,
-     "parts": [
-      {
-       "name": "started",
-       "pos": "",
-       "v": 97.0
-      },
-      {
-       "name": "best available",
-       "pos": "",
-       "v": 119.0
+       "v": 104.0
       }
      ],
      "source": "assumed",
      "rank": 3
+    },
+    {
+     "slot": 3,
+     "team": "Gotta Go Fast",
+     "value": 85.4,
+     "parts": [
+      {
+       "name": "started",
+       "pos": "",
+       "v": 88.0
+      },
+      {
+       "name": "best available",
+       "pos": "",
+       "v": 103.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 4
+    },
+    {
+     "slot": 7,
+     "team": "The Brockness Monster",
+     "value": 81.7,
+     "parts": [
+      {
+       "name": "started",
+       "pos": "",
+       "v": 103.0
+      },
+      {
+       "name": "best available",
+       "pos": "",
+       "v": 126.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 5
     }
    ],
    "totals": [
@@ -7857,84 +7894,84 @@
      "slot": 1,
      "team": "Always the McBridesmaid",
      "proj": 113.23,
-     "act": 125.0,
+     "act": 136.0,
      "opp": 10
     },
     {
      "slot": 2,
      "team": "One Mo Time For Igoe",
      "proj": 100.36,
-     "act": 75.0,
+     "act": 81.0,
      "opp": 8
     },
     {
      "slot": 3,
      "team": "Gotta Go Fast",
      "proj": 140.61,
-     "act": 81.0,
+     "act": 88.0,
      "opp": 5
     },
     {
      "slot": 4,
      "team": "Broad Street Bullies",
-     "proj": 82.22,
-     "act": 89.0,
+     "proj": 82.21,
+     "act": 106.0,
      "opp": 12
     },
     {
      "slot": 5,
      "team": "Enstrouded",
-     "proj": 127.73,
-     "act": 70.0,
+     "proj": 127.69,
+     "act": 102.0,
      "opp": 3
     },
     {
      "slot": 6,
      "team": "Papa's playmakers",
      "proj": 134.96,
-     "act": 50.0,
+     "act": 84.0,
      "opp": 11
     },
     {
      "slot": 7,
      "team": "The Brockness Monster",
      "proj": 128.33,
-     "act": 97.0,
+     "act": 103.0,
      "opp": 9
     },
     {
      "slot": 8,
      "team": "Likely Cooked",
-     "proj": 140.47,
-     "act": 103.0,
+     "proj": 139.65,
+     "act": 150.0,
      "opp": 2
     },
     {
      "slot": 9,
      "team": "Bronny James",
      "proj": 122.2,
-     "act": 74.0,
+     "act": 123.0,
      "opp": 7
     },
     {
      "slot": 10,
      "team": "Trade the team away",
      "proj": 102.84,
-     "act": 70.0,
+     "act": 74.0,
      "opp": 1
     },
     {
      "slot": 11,
      "team": "angryBIRDS",
      "proj": 107.01,
-     "act": 55.0,
+     "act": 120.0,
      "opp": 6
     },
     {
      "slot": 12,
      "team": "Mr. Flapjack",
      "proj": 93.35,
-     "act": 70.0,
+     "act": 95.0,
      "opp": 4
     }
    ],
