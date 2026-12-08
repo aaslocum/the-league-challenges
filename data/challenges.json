@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "built_at": "2026-12-07T23:18:57",
+ "built_at": "2026-12-08T08:18:14",
  "season": 2026,
  "current_week": 14,
  "teams": [
@@ -8061,19 +8061,78 @@
    "lineup_error": null,
    "projected": [
     {
+     "slot": 3,
+     "team": "Gotta Go Fast",
+     "value": 141.35,
+     "parts": [
+      {
+       "name": "Jahmyr Gibbs",
+       "pos": "RB",
+       "v": 30.43
+      },
+      {
+       "name": "Joe Burrow",
+       "pos": "QB",
+       "v": 18.65
+      },
+      {
+       "name": "Jaguars",
+       "pos": "DEF",
+       "v": 15.04
+      },
+      {
+       "name": "Zach Charbonnet",
+       "pos": "RB",
+       "v": 13.9
+      },
+      {
+       "name": "Blake Corum",
+       "pos": "RB",
+       "v": 13.54
+      },
+      {
+       "name": "Stefon Diggs",
+       "pos": "WR",
+       "v": 12.12
+      },
+      {
+       "name": "Will Reichard",
+       "pos": "K",
+       "v": 10.57
+      },
+      {
+       "name": "Denzel Boston",
+       "pos": "WR",
+       "v": 10.31
+      },
+      {
+       "name": "Harold Fannin",
+       "pos": "TE",
+       "v": 10.26
+      },
+      {
+       "name": "Mike Gesicki",
+       "pos": "TE",
+       "v": 6.53
+      }
+     ],
+     "source": "assumed",
+     "rank": 1
+    },
+    {
      "slot": 7,
      "team": "The Brockness Monster",
-     "value": 140.43,
+     "value": 140.35,
      "parts": [
       {
        "name": "Kenneth Walker",
        "pos": "RB",
-       "v": 23.7
+       "v": 23.57
       },
       {
        "name": "Patrick Mahomes",
        "pos": "QB",
-       "v": 19.6
+       "v": 19.48
       },
       {
        "name": "Tony Pollard",
@@ -8083,22 +8142,22 @@
       {
        "name": "Mike Evans",
        "pos": "WR",
-       "v": 14.24
+       "v": 14.23
       },
       {
        "name": "DeVonta Smith",
        "pos": "WR",
-       "v": 14.15
+       "v": 14.22
       },
       {
        "name": "George Kittle",
        "pos": "TE",
-       "v": 12.69
+       "v": 12.74
       },
       {
        "name": "Ladd McConkey",
        "pos": "WR",
-       "v": 11.07
+       "v": 11.13
       },
       {
        "name": "Tucker Kraft",
@@ -8117,96 +8176,37 @@
       }
      ],
      "source": "assumed",
-     "rank": 1
-    },
-    {
-     "slot": 3,
-     "team": "Gotta Go Fast",
-     "value": 139.97,
-     "parts": [
-      {
-       "name": "Jahmyr Gibbs",
-       "pos": "RB",
-       "v": 30.43
-      },
-      {
-       "name": "Joe Burrow",
-       "pos": "QB",
-       "v": 18.73
-      },
-      {
-       "name": "Jaguars",
-       "pos": "DEF",
-       "v": 14.97
-      },
-      {
-       "name": "Zach Charbonnet",
-       "pos": "RB",
-       "v": 13.89
-      },
-      {
-       "name": "Blake Corum",
-       "pos": "RB",
-       "v": 13.6
-      },
-      {
-       "name": "Stefon Diggs",
-       "pos": "WR",
-       "v": 12.12
-      },
-      {
-       "name": "Will Reichard",
-       "pos": "K",
-       "v": 10.37
-      },
-      {
-       "name": "Harold Fannin",
-       "pos": "TE",
-       "v": 10.1
-      },
-      {
-       "name": "Denzel Boston",
-       "pos": "WR",
-       "v": 9.16
-      },
-      {
-       "name": "Mike Gesicki",
-       "pos": "TE",
-       "v": 6.6
-      }
-     ],
-     "source": "assumed",
      "rank": 2
     },
     {
      "slot": 8,
      "team": "Likely Cooked",
-     "value": 138.01,
+     "value": 138.07,
      "parts": [
       {
        "name": "Caleb Williams",
        "pos": "QB",
-       "v": 20.92
+       "v": 20.96
       },
       {
        "name": "Justin Jefferson",
        "pos": "WR",
-       "v": 17.6
+       "v": 17.61
       },
       {
        "name": "James Cook",
        "pos": "RB",
-       "v": 16.66
+       "v": 16.72
       },
       {
        "name": "D'Andre Swift",
        "pos": "RB",
-       "v": 15.97
+       "v": 15.92
       },
       {
        "name": "Drake London",
        "pos": "WR",
-       "v": 13.0
+       "v": 13.17
       },
       {
        "name": "Jameson Williams",
@@ -8216,22 +8216,22 @@
       {
        "name": "Isaiah Likely",
        "pos": "TE",
-       "v": 11.37
+       "v": 11.38
       },
       {
        "name": "Texans",
        "pos": "DEF",
-       "v": 11.13
+       "v": 11.0
       },
       {
        "name": "Ollie Gordon II",
        "pos": "RB",
-       "v": 9.74
+       "v": 9.75
       },
       {
        "name": "Chris Boswell",
        "pos": "K",
-       "v": 8.62
+       "v": 8.56
       }
      ],
      "source": "assumed",
@@ -8240,12 +8240,12 @@
     {
      "slot": 9,
      "team": "Bronny James",
-     "value": 136.76,
+     "value": 137.13,
      "parts": [
       {
        "name": "Josh Allen",
        "pos": "QB",
-       "v": 17.57
+       "v": 17.61
       },
       {
        "name": "Zay Flowers",
@@ -8265,7 +8265,7 @@
       {
        "name": "Saquon Barkley",
        "pos": "RB",
-       "v": 14.37
+       "v": 14.5
       },
       {
        "name": "Garrett Wilson",
@@ -8290,7 +8290,7 @@
       {
        "name": "Spencer Shrader",
        "pos": "K",
-       "v": 8.84
+       "v": 9.04
       }
      ],
      "source": "assumed",
@@ -8299,7 +8299,7 @@
     {
      "slot": 5,
      "team": "Enstrouded",
-     "value": 127.11,
+     "value": 127.22,
      "parts": [
       {
        "name": "C.J. Stroud",
@@ -8314,12 +8314,12 @@
       {
        "name": "Jonathan Taylor",
        "pos": "RB",
-       "v": 14.92
+       "v": 14.98
       },
       {
        "name": "Malik Nabers",
        "pos": "WR",
-       "v": 12.78
+       "v": 12.86
       },
       {
        "name": "Sam LaPorta",
@@ -8329,27 +8329,27 @@
       {
        "name": "Bills",
        "pos": "DEF",
-       "v": 12.16
+       "v": 11.95
       },
       {
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "v": 11.64
+       "v": 11.67
       },
       {
        "name": "Ka'imi Fairbairn",
        "pos": "K",
-       "v": 10.66
+       "v": 10.76
       },
       {
        "name": "Chase Brown",
        "pos": "RB",
-       "v": 9.58
+       "v": 9.57
       },
       {
        "name": "Dalton Kincaid",
        "pos": "TE",
-       "v": 8.69
+       "v": 8.75
       }
      ],
      "source": "assumed",
@@ -8358,12 +8358,12 @@
     {
      "slot": 6,
      "team": "Papa's playmakers",
-     "value": 126.41,
+     "value": 126.62,
      "parts": [
       {
        "name": "Jaxon Smith-Njigba",
        "pos": "WR",
-       "v": 23.59
+       "v": 23.67
       },
       {
        "name": "Amon-Ra St. Brown",
@@ -8373,7 +8373,7 @@
       {
        "name": "Bryce Young",
        "pos": "QB",
-       "v": 17.28
+       "v": 17.37
       },
       {
        "name": "SEA DEF",
@@ -8383,17 +8383,17 @@
       {
        "name": "Travis Kelce",
        "pos": "TE",
-       "v": 12.35
+       "v": 12.27
       },
       {
        "name": "Cam Little",
        "pos": "K",
-       "v": 11.01
+       "v": 11.2
       },
       {
        "name": "Jaylen Warren",
        "pos": "RB",
-       "v": 10.52
+       "v": 10.45
       },
       {
        "name": "Tre Tucker",
@@ -8412,7 +8412,7 @@
     {
      "slot": 11,
      "team": "angryBIRDS",
-     "value": 122.13,
+     "value": 122.26,
      "parts": [
       {
        "name": "Bo Nix",
@@ -8422,7 +8422,7 @@
       {
        "name": "Tetairoa McMillan",
        "pos": "WR",
-       "v": 14.22
+       "v": 14.33
       },
       {
        "name": "Derrick Henry",
@@ -8432,12 +8432,12 @@
       {
        "name": "Chris Olave",
        "pos": "WR",
-       "v": 13.46
+       "v": 13.52
       },
       {
        "name": "Rome Odunze",
        "pos": "WR",
-       "v": 13.41
+       "v": 13.43
       },
       {
        "name": "Commanders",
@@ -8447,7 +8447,7 @@
       {
        "name": "Tyler Warren",
        "pos": "TE",
-       "v": 10.35
+       "v": 10.36
       },
       {
        "name": "Aaron Jones Sr.",
@@ -8462,7 +8462,7 @@
       {
        "name": "DK Metcalf",
        "pos": "WR",
-       "v": 8.83
+       "v": 8.76
       }
      ],
      "source": "assumed",
@@ -8471,22 +8471,22 @@
     {
      "slot": 2,
      "team": "One Mo Time For Igoe",
-     "value": 114.27,
+     "value": 114.4,
      "parts": [
       {
        "name": "Christian McCaffrey",
        "pos": "RB",
-       "v": 18.89
+       "v": 18.94
       },
       {
        "name": "Brock Purdy",
        "pos": "QB",
-       "v": 16.64
+       "v": 16.78
       },
       {
        "name": "Luther Burden",
        "pos": "WR",
-       "v": 16.4
+       "v": 16.43
       },
       {
        "name": "Ashton Jeanty",
@@ -8496,12 +8496,12 @@
       {
        "name": "Jalen Coker",
        "pos": "WR",
-       "v": 12.95
+       "v": 12.99
       },
       {
        "name": "Jason Myers",
        "pos": "K",
-       "v": 10.24
+       "v": 10.11
       },
       {
        "name": "Emeka Egbuka",
@@ -8525,7 +8525,7 @@
     {
      "slot": 12,
      "team": "Mr. Flapjack",
-     "value": 113.06,
+     "value": 113.05,
      "parts": [
       {
        "name": "Jared Goff",
@@ -8535,7 +8535,7 @@
       {
        "name": "Chuba Hubbard",
        "pos": "RB",
-       "v": 18.19
+       "v": 18.23
       },
       {
        "name": "Rhamondre Stevenson",
@@ -8543,34 +8543,34 @@
        "v": 14.67
       },
       {
-       "name": "BAL DEF",
-       "pos": "DEF",
-       "v": 12.37
-      },
-      {
        "name": "Omarion Hampton",
        "pos": "RB",
        "v": 12.32
       },
       {
+       "name": "BAL DEF",
+       "pos": "DEF",
+       "v": 12.3
+      },
+      {
        "name": "KC Concepcion Jr.",
        "pos": "WR",
-       "v": 10.31
+       "v": 10.49
       },
       {
        "name": "Evan McPherson",
        "pos": "K",
-       "v": 9.7
+       "v": 9.67
       },
       {
        "name": "Josh Downs",
        "pos": "WR",
-       "v": 8.29
+       "v": 8.22
       },
       {
        "name": "Tyler Higbee",
        "pos": "TE",
-       "v": 7.83
+       "v": 7.77
       }
      ],
      "source": "assumed",
@@ -8579,12 +8579,12 @@
     {
      "slot": 1,
      "team": "Always the McBridesmaid",
-     "value": 111.9,
+     "value": 110.84,
      "parts": [
       {
        "name": "Bijan Robinson",
        "pos": "RB",
-       "v": 18.9
+       "v": 18.88
       },
       {
        "name": "Raiders",
@@ -8604,12 +8604,12 @@
       {
        "name": "Rashee Rice",
        "pos": "WR",
-       "v": 12.7
+       "v": 12.62
       },
       {
        "name": "Jake Bates",
        "pos": "K",
-       "v": 11.72
+       "v": 10.76
       },
       {
        "name": "Breece Hall",
@@ -8628,32 +8628,32 @@
     {
      "slot": 4,
      "team": "Broad Street Bullies",
-     "value": 85.79,
+     "value": 85.57,
      "parts": [
       {
        "name": "Ja'Marr Chase",
        "pos": "WR",
-       "v": 17.28
+       "v": 17.2
       },
       {
        "name": "Matthew Stafford",
        "pos": "QB",
-       "v": 13.03
+       "v": 12.93
       },
       {
        "name": "PHI DEF",
        "pos": "DEF",
-       "v": 12.94
+       "v": 12.86
       },
       {
        "name": "Caleb Douglas",
        "pos": "WR",
-       "v": 9.72
+       "v": 9.73
       },
       {
        "name": "Audric Estime",
        "pos": "RB",
-       "v": 8.55
+       "v": 8.57
       },
       {
        "name": "Jason Sanders",
@@ -8663,7 +8663,7 @@
       {
        "name": "Rashid Shaheed",
        "pos": "WR",
-       "v": 8.09
+       "v": 8.1
       },
       {
        "name": "Dalton Schultz",
@@ -8677,12 +8677,12 @@
     {
      "slot": 10,
      "team": "Trade the team away",
-     "value": 80.99,
+     "value": 81.14,
      "parts": [
       {
        "name": "Trevor Lawrence",
        "pos": "QB",
-       "v": 16.85
+       "v": 16.79
       },
       {
        "name": "Nico Collins",
@@ -8692,7 +8692,7 @@
       {
        "name": "Chiefs",
        "pos": "DEF",
-       "v": 10.93
+       "v": 11.0
       },
       {
        "name": "Jakobi Meyers",
@@ -8702,27 +8702,27 @@
       {
        "name": "Devaughn Vele",
        "pos": "WR",
-       "v": 7.53
+       "v": 7.56
       },
       {
        "name": "Dylan Sampson",
        "pos": "RB",
-       "v": 7.11
+       "v": 7.19
       },
       {
        "name": "Juwan Johnson",
        "pos": "TE",
-       "v": 6.39
+       "v": 6.42
       },
       {
        "name": "Keenan Allen",
        "pos": "WR",
-       "v": 5.19
+       "v": 5.18
       },
       {
        "name": "Alvin Kamara",
        "pos": "RB",
-       "v": 3.23
+       "v": 3.24
       }
      ],
      "source": "assumed",
@@ -8734,84 +8734,84 @@
     {
      "slot": 1,
      "team": "Always the McBridesmaid",
-     "proj": 111.9,
+     "proj": 110.84,
      "act": null,
      "opp": 9
     },
     {
      "slot": 2,
      "team": "One Mo Time For Igoe",
-     "proj": 114.27,
+     "proj": 114.4,
      "act": null,
      "opp": 5
     },
     {
      "slot": 3,
      "team": "Gotta Go Fast",
-     "proj": 139.97,
+     "proj": 141.35,
      "act": null,
      "opp": 7
     },
     {
      "slot": 4,
      "team": "Broad Street Bullies",
-     "proj": 85.79,
+     "proj": 85.57,
      "act": null,
      "opp": 10
     },
     {
      "slot": 5,
      "team": "Enstrouded",
-     "proj": 127.11,
+     "proj": 127.22,
      "act": null,
      "opp": 2
     },
     {
      "slot": 6,
      "team": "Papa's playmakers",
-     "proj": 126.41,
+     "proj": 126.62,
      "act": null,
      "opp": 12
     },
     {
      "slot": 7,
      "team": "The Brockness Monster",
-     "proj": 140.43,
+     "proj": 140.35,
      "act": null,
      "opp": 3
     },
     {
      "slot": 8,
      "team": "Likely Cooked",
-     "proj": 138.01,
+     "proj": 138.07,
      "act": null,
      "opp": 11
     },
     {
      "slot": 9,
      "team": "Bronny James",
-     "proj": 136.76,
+     "proj": 137.13,
      "act": null,
      "opp": 1
     },
     {
      "slot": 10,
      "team": "Trade the team away",
-     "proj": 80.99,
+     "proj": 81.14,
      "act": null,
      "opp": 4
     },
     {
      "slot": 11,
      "team": "angryBIRDS",
-     "proj": 122.13,
+     "proj": 122.26,
      "act": null,
      "opp": 8
     },
     {
      "slot": 12,
      "team": "Mr. Flapjack",
-     "proj": 113.06,
+     "proj": 113.05,
      "act": null,
      "opp": 6
     }
