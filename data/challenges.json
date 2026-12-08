@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "built_at": "2026-12-06T23:18:18",
+ "built_at": "2026-12-07T20:18:12",
  "season": 2026,
- "current_week": 13,
+ "current_week": 14,
  "teams": [
   {
    "slot": 1,
@@ -7746,16 +7746,14 @@
    "direction": "max",
    "projectable": false,
    "needs_lineups": true,
-   "status": "live",
+   "status": "final",
    "completeness": {
     "season": 2026,
     "week": 13,
-    "have": 13,
+    "have": 14,
     "scheduled": 14,
-    "missing": [
-     "DAL@SEA"
-    ],
-    "status": "partial"
+    "missing": [],
+    "status": "final"
    },
    "lineups": {
     "manual": [],
@@ -7793,6 +7791,25 @@
    "lineup_error": "captured 2026-11-14, before week 13 began (2026-11-30 was week 12's last game) -- so it describes an earlier week than the one it is labelled with",
    "projected": null,
    "actual": [
+    {
+     "slot": 6,
+     "team": "Papa's playmakers",
+     "value": 100.0,
+     "parts": [
+      {
+       "name": "started",
+       "pos": "",
+       "v": 85.0
+      },
+      {
+       "name": "best available",
+       "pos": "",
+       "v": 85.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 1
+    },
     {
      "slot": 8,
      "team": "Likely Cooked",
@@ -7848,7 +7865,7 @@
       }
      ],
      "source": "assumed",
-     "rank": 3
+     "rank": 4
     },
     {
      "slot": 3,
@@ -7867,7 +7884,7 @@
       }
      ],
      "source": "assumed",
-     "rank": 4
+     "rank": 5
     },
     {
      "slot": 7,
@@ -7886,7 +7903,7 @@
       }
      ],
      "source": "assumed",
-     "rank": 5
+     "rank": 6
     }
    ],
    "totals": [
@@ -7900,21 +7917,21 @@
     {
      "slot": 2,
      "team": "One Mo Time For Igoe",
-     "proj": 100.36,
-     "act": 81.0,
+     "proj": 100.5,
+     "act": 82.0,
      "opp": 8
     },
     {
      "slot": 3,
      "team": "Gotta Go Fast",
-     "proj": 140.61,
+     "proj": 140.49,
      "act": 88.0,
      "opp": 5
     },
     {
      "slot": 4,
      "team": "Broad Street Bullies",
-     "proj": 82.21,
+     "proj": 82.15,
      "act": 106.0,
      "opp": 12
     },
@@ -7928,8 +7945,8 @@
     {
      "slot": 6,
      "team": "Papa's playmakers",
-     "proj": 134.96,
-     "act": 84.0,
+     "proj": 134.68,
+     "act": 85.0,
      "opp": 11
     },
     {
@@ -7956,7 +7973,7 @@
     {
      "slot": 10,
      "team": "Trade the team away",
-     "proj": 102.84,
+     "proj": 102.89,
      "act": 74.0,
      "opp": 1
     },
@@ -7975,7 +7992,19 @@
      "opp": 4
     }
    ],
-   "winner": null,
+   "winner": {
+    "slot": null,
+    "team": null,
+    "value": 100.0,
+    "push": true,
+    "tied": [
+     "Papa's playmakers",
+     "Likely Cooked",
+     "Bronny James"
+    ],
+    "note": "tied -- the pot pushes to week 14",
+    "source": "push"
+   },
    "carry_from": []
   },
   {
@@ -8813,7 +8842,9 @@
     }
    ],
    "winner": null,
-   "carry_from": []
+   "carry_from": [
+    13
+   ]
   }
  ],
  "standings": [
