@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "built_at": "2026-12-14T20:18:11",
+ "built_at": "2026-12-17T23:18:59",
  "season": 2026,
  "current_week": 14,
  "teams": [
@@ -8061,65 +8061,6 @@
    "lineup_error": null,
    "projected": [
     {
-     "slot": 7,
-     "team": "The Brockness Monster",
-     "value": 141.58,
-     "parts": [
-      {
-       "name": "Kenneth Walker",
-       "pos": "RB",
-       "v": 23.9
-      },
-      {
-       "name": "Patrick Mahomes",
-       "pos": "QB",
-       "v": 18.61
-      },
-      {
-       "name": "Tony Pollard",
-       "pos": "RB",
-       "v": 15.48
-      },
-      {
-       "name": "DeVonta Smith",
-       "pos": "WR",
-       "v": 14.11
-      },
-      {
-       "name": "Mike Evans",
-       "pos": "WR",
-       "v": 13.96
-      },
-      {
-       "name": "Ladd McConkey",
-       "pos": "WR",
-       "v": 12.71
-      },
-      {
-       "name": "George Kittle",
-       "pos": "TE",
-       "v": 12.55
-      },
-      {
-       "name": "Packers",
-       "pos": "DEF",
-       "v": 10.73
-      },
-      {
-       "name": "Kyren Williams",
-       "pos": "RB",
-       "v": 9.77
-      },
-      {
-       "name": "Matt Gay",
-       "pos": "K",
-       "v": 9.76
-      }
-     ],
-     "source": "assumed",
-     "rank": 1
-    },
-    {
      "slot": 9,
      "team": "Bronny James",
      "value": 140.55,
@@ -8173,6 +8114,65 @@
        "name": "Spencer Shrader",
        "pos": "K",
        "v": 9.04
+      }
+     ],
+     "source": "assumed",
+     "rank": 1
+    },
+    {
+     "slot": 7,
+     "team": "The Brockness Monster",
+     "value": 137.07,
+     "parts": [
+      {
+       "name": "Kenneth Walker",
+       "pos": "RB",
+       "v": 23.9
+      },
+      {
+       "name": "Patrick Mahomes",
+       "pos": "QB",
+       "v": 18.61
+      },
+      {
+       "name": "Tony Pollard",
+       "pos": "RB",
+       "v": 15.48
+      },
+      {
+       "name": "DeVonta Smith",
+       "pos": "WR",
+       "v": 14.11
+      },
+      {
+       "name": "Ladd McConkey",
+       "pos": "WR",
+       "v": 12.71
+      },
+      {
+       "name": "George Kittle",
+       "pos": "TE",
+       "v": 12.55
+      },
+      {
+       "name": "Packers",
+       "pos": "DEF",
+       "v": 10.73
+      },
+      {
+       "name": "Kyren Williams",
+       "pos": "RB",
+       "v": 9.77
+      },
+      {
+       "name": "Matt Gay",
+       "pos": "K",
+       "v": 9.76
+      },
+      {
+       "name": "Jaylen Waddle",
+       "pos": "WR",
+       "v": 9.45
       }
      ],
      "source": "assumed",
@@ -8738,7 +8738,7 @@
     {
      "slot": 6,
      "team": "Papa's playmakers",
-     "value": 177.0,
+     "value": 195.0,
      "parts": [
       {
        "name": "Jaxon Smith-Njigba",
@@ -8771,6 +8771,16 @@
        "v": 19.0
       },
       {
+       "name": "Jaylen Warren",
+       "pos": "RB",
+       "v": 9.0
+      },
+      {
+       "name": "Cam Little",
+       "pos": "K",
+       "v": 9.0
+      },
+      {
        "name": "DeMario Douglas",
        "pos": "WR",
        "v": 8.0
@@ -8782,7 +8792,7 @@
     {
      "slot": 8,
      "team": "Likely Cooked",
-     "value": 154.0,
+     "value": 173.0,
      "parts": [
       {
        "name": "Jameson Williams",
@@ -8818,6 +8828,21 @@
        "name": "Justin Jefferson",
        "pos": "WR",
        "v": 15.0
+      },
+      {
+       "name": "Chris Boswell",
+       "pos": "K",
+       "v": 11.0
+      },
+      {
+       "name": "Germie Bernard",
+       "pos": "WR",
+       "v": 5.0
+      },
+      {
+       "name": "Rico Dowdle",
+       "pos": "RB",
+       "v": 3.0
       }
      ],
      "source": "assumed",
@@ -8996,6 +9021,65 @@
      "rank": 5
     },
     {
+     "slot": 3,
+     "team": "Gotta Go Fast",
+     "value": 114.0,
+     "parts": [
+      {
+       "name": "Harold Fannin",
+       "pos": "TE",
+       "v": 16.0
+      },
+      {
+       "name": "Zach Charbonnet",
+       "pos": "RB",
+       "v": 16.0
+      },
+      {
+       "name": "Jaguars",
+       "pos": "DEF",
+       "v": 16.0
+      },
+      {
+       "name": "Joe Burrow",
+       "pos": "QB",
+       "v": 14.0
+      },
+      {
+       "name": "Travis Etienne Jr.",
+       "pos": "RB",
+       "v": 14.0
+      },
+      {
+       "name": "Blake Corum",
+       "pos": "RB",
+       "v": 13.0
+      },
+      {
+       "name": "Stefon Diggs",
+       "pos": "WR",
+       "v": 8.0
+      },
+      {
+       "name": "Tee Higgins",
+       "pos": "WR",
+       "v": 7.0
+      },
+      {
+       "name": "Will Reichard",
+       "pos": "K",
+       "v": 6.0
+      },
+      {
+       "name": "Omar Cooper Jr.",
+       "pos": "WR",
+       "v": 4.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 6
+    },
+    {
      "slot": 2,
      "team": "One Mo Time For Igoe",
      "value": 109.0,
@@ -9047,7 +9131,7 @@
       }
      ],
      "source": "assumed",
-     "rank": 6
+     "rank": 7
     },
     {
      "slot": 11,
@@ -9101,7 +9185,7 @@
       }
      ],
      "source": "assumed",
-     "rank": 6
+     "rank": 7
     },
     {
      "slot": 1,
@@ -9150,71 +9234,12 @@
       }
      ],
      "source": "assumed",
-     "rank": 8
-    },
-    {
-     "slot": 3,
-     "team": "Gotta Go Fast",
-     "value": 99.0,
-     "parts": [
-      {
-       "name": "Harold Fannin",
-       "pos": "TE",
-       "v": 16.0
-      },
-      {
-       "name": "Zach Charbonnet",
-       "pos": "RB",
-       "v": 16.0
-      },
-      {
-       "name": "Joe Burrow",
-       "pos": "QB",
-       "v": 14.0
-      },
-      {
-       "name": "Travis Etienne Jr.",
-       "pos": "RB",
-       "v": 14.0
-      },
-      {
-       "name": "Blake Corum",
-       "pos": "RB",
-       "v": 13.0
-      },
-      {
-       "name": "Stefon Diggs",
-       "pos": "WR",
-       "v": 8.0
-      },
-      {
-       "name": "Tee Higgins",
-       "pos": "WR",
-       "v": 7.0
-      },
-      {
-       "name": "Will Reichard",
-       "pos": "K",
-       "v": 6.0
-      },
-      {
-       "name": "Omar Cooper Jr.",
-       "pos": "WR",
-       "v": 4.0
-      },
-      {
-       "name": "Jaguars",
-       "pos": "DEF",
-       "v": 1.0
-      }
-     ],
-     "source": "assumed",
      "rank": 9
     },
     {
      "slot": 7,
      "team": "The Brockness Monster",
-     "value": 96.0,
+     "value": 103.0,
      "parts": [
       {
        "name": "Tony Pollard",
@@ -9247,6 +9272,11 @@
        "v": 9.0
       },
       {
+       "name": "Jaylen Waddle",
+       "pos": "WR",
+       "v": 9.0
+      },
+      {
        "name": "Packers",
        "pos": "DEF",
        "v": 5.0
@@ -9255,15 +9285,64 @@
        "name": "Kyren Williams",
        "pos": "RB",
        "v": 3.0
-      },
-      {
-       "name": "Mike Evans",
-       "pos": "WR",
-       "v": 2.0
       }
      ],
      "source": "assumed",
      "rank": 10
+    },
+    {
+     "slot": 10,
+     "team": "Trade the team away",
+     "value": 102.0,
+     "parts": [
+      {
+       "name": "Jakobi Meyers",
+       "pos": "WR",
+       "v": 23.0
+      },
+      {
+       "name": "Nico Collins",
+       "pos": "WR",
+       "v": 15.0
+      },
+      {
+       "name": "Dylan Sampson",
+       "pos": "RB",
+       "v": 15.0
+      },
+      {
+       "name": "Chiefs",
+       "pos": "DEF",
+       "v": 14.0
+      },
+      {
+       "name": "Juwan Johnson",
+       "pos": "TE",
+       "v": 13.0
+      },
+      {
+       "name": "Trevor Lawrence",
+       "pos": "QB",
+       "v": 6.0
+      },
+      {
+       "name": "Devaughn Vele",
+       "pos": "WR",
+       "v": 6.0
+      },
+      {
+       "name": "Cam Skattebo",
+       "pos": "RB",
+       "v": 5.0
+      },
+      {
+       "name": "Keenan Allen",
+       "pos": "WR",
+       "v": 5.0
+      }
+     ],
+     "source": "assumed",
+     "rank": 11
     },
     {
      "slot": 4,
@@ -9312,50 +9391,6 @@
       }
      ],
      "source": "assumed",
-     "rank": 11
-    },
-    {
-     "slot": 10,
-     "team": "Trade the team away",
-     "value": 73.0,
-     "parts": [
-      {
-       "name": "Nico Collins",
-       "pos": "WR",
-       "v": 15.0
-      },
-      {
-       "name": "Dylan Sampson",
-       "pos": "RB",
-       "v": 15.0
-      },
-      {
-       "name": "Chiefs",
-       "pos": "DEF",
-       "v": 14.0
-      },
-      {
-       "name": "Juwan Johnson",
-       "pos": "TE",
-       "v": 13.0
-      },
-      {
-       "name": "Devaughn Vele",
-       "pos": "WR",
-       "v": 6.0
-      },
-      {
-       "name": "Cam Skattebo",
-       "pos": "RB",
-       "v": 5.0
-      },
-      {
-       "name": "Keenan Allen",
-       "pos": "WR",
-       "v": 5.0
-      }
-     ],
-     "source": "assumed",
      "rank": 12
     }
    ],
@@ -9378,7 +9413,7 @@
      "slot": 3,
      "team": "Gotta Go Fast",
      "proj": 129.98,
-     "act": 99.0,
+     "act": 114.0,
      "opp": 7
     },
     {
@@ -9399,21 +9434,21 @@
      "slot": 6,
      "team": "Papa's playmakers",
      "proj": 125.09,
-     "act": 177.0,
+     "act": 195.0,
      "opp": 12
     },
     {
      "slot": 7,
      "team": "The Brockness Monster",
-     "proj": 141.58,
-     "act": 96.0,
+     "proj": 137.07,
+     "act": 103.0,
      "opp": 3
     },
     {
      "slot": 8,
      "team": "Likely Cooked",
      "proj": 125.61,
-     "act": 154.0,
+     "act": 173.0,
      "opp": 11
     },
     {
@@ -9427,7 +9462,7 @@
      "slot": 10,
      "team": "Trade the team away",
      "proj": 87.84,
-     "act": 73.0,
+     "act": 102.0,
      "opp": 4
     },
     {
@@ -9448,7 +9483,7 @@
    "winner": {
     "slot": 6,
     "team": "Papa's playmakers",
-    "value": 177.0,
+    "value": 195.0,
     "note": "",
     "source": "computed"
    },
