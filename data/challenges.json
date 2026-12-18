@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "built_at": "2026-12-17T23:18:59",
+ "built_at": "2026-12-18T14:18:14",
  "season": 2026,
  "current_week": 14,
  "teams": [
@@ -8061,65 +8061,6 @@
    "lineup_error": null,
    "projected": [
     {
-     "slot": 9,
-     "team": "Bronny James",
-     "value": 140.55,
-     "parts": [
-      {
-       "name": "Bucky Irving",
-       "pos": "RB",
-       "v": 19.85
-      },
-      {
-       "name": "Josh Allen",
-       "pos": "QB",
-       "v": 18.33
-      },
-      {
-       "name": "Zay Flowers",
-       "pos": "WR",
-       "v": 16.2
-      },
-      {
-       "name": "MIN DEF",
-       "pos": "DEF",
-       "v": 15.06
-      },
-      {
-       "name": "Garrett Wilson",
-       "pos": "WR",
-       "v": 13.18
-      },
-      {
-       "name": "Jonah Coleman",
-       "pos": "RB",
-       "v": 12.97
-      },
-      {
-       "name": "DJ Moore",
-       "pos": "WR",
-       "v": 12.46
-      },
-      {
-       "name": "T.J. Hockenson",
-       "pos": "TE",
-       "v": 11.81
-      },
-      {
-       "name": "Saquon Barkley",
-       "pos": "RB",
-       "v": 11.65
-      },
-      {
-       "name": "Spencer Shrader",
-       "pos": "K",
-       "v": 9.04
-      }
-     ],
-     "source": "assumed",
-     "rank": 1
-    },
-    {
      "slot": 7,
      "team": "The Brockness Monster",
      "value": 137.07,
@@ -8173,6 +8114,65 @@
        "name": "Jaylen Waddle",
        "pos": "WR",
        "v": 9.45
+      }
+     ],
+     "source": "assumed",
+     "rank": 1
+    },
+    {
+     "slot": 9,
+     "team": "Bronny James",
+     "value": 132.15,
+     "parts": [
+      {
+       "name": "Josh Allen",
+       "pos": "QB",
+       "v": 18.33
+      },
+      {
+       "name": "Zay Flowers",
+       "pos": "WR",
+       "v": 16.2
+      },
+      {
+       "name": "MIN DEF",
+       "pos": "DEF",
+       "v": 15.06
+      },
+      {
+       "name": "Garrett Wilson",
+       "pos": "WR",
+       "v": 13.18
+      },
+      {
+       "name": "Jonah Coleman",
+       "pos": "RB",
+       "v": 12.97
+      },
+      {
+       "name": "DJ Moore",
+       "pos": "WR",
+       "v": 12.46
+      },
+      {
+       "name": "T.J. Hockenson",
+       "pos": "TE",
+       "v": 11.81
+      },
+      {
+       "name": "Saquon Barkley",
+       "pos": "RB",
+       "v": 11.65
+      },
+      {
+       "name": "Bhayshul Tuten",
+       "pos": "RB",
+       "v": 11.45
+      },
+      {
+       "name": "Spencer Shrader",
+       "pos": "K",
+       "v": 9.04
       }
      ],
      "source": "assumed",
@@ -8631,60 +8631,6 @@
      "rank": 10
     },
     {
-     "slot": 10,
-     "team": "Trade the team away",
-     "value": 87.84,
-     "parts": [
-      {
-       "name": "Trevor Lawrence",
-       "pos": "QB",
-       "v": 15.78
-      },
-      {
-       "name": "Nico Collins",
-       "pos": "WR",
-       "v": 14.24
-      },
-      {
-       "name": "Chiefs",
-       "pos": "DEF",
-       "v": 10.74
-      },
-      {
-       "name": "Dylan Sampson",
-       "pos": "RB",
-       "v": 10.73
-      },
-      {
-       "name": "Jakobi Meyers",
-       "pos": "WR",
-       "v": 9.94
-      },
-      {
-       "name": "Devaughn Vele",
-       "pos": "WR",
-       "v": 7.56
-      },
-      {
-       "name": "Keenan Allen",
-       "pos": "WR",
-       "v": 6.44
-      },
-      {
-       "name": "Cam Skattebo",
-       "pos": "RB",
-       "v": 6.34
-      },
-      {
-       "name": "Juwan Johnson",
-       "pos": "TE",
-       "v": 6.07
-      }
-     ],
-     "source": "assumed",
-     "rank": 11
-    },
-    {
      "slot": 4,
      "team": "Broad Street Bullies",
      "value": 82.17,
@@ -8728,6 +8674,55 @@
        "name": "Dalton Schultz",
        "pos": "TE",
        "v": 7.32
+      }
+     ],
+     "source": "assumed",
+     "rank": 11
+    },
+    {
+     "slot": 10,
+     "team": "Trade the team away",
+     "value": 72.06,
+     "parts": [
+      {
+       "name": "Nico Collins",
+       "pos": "WR",
+       "v": 14.24
+      },
+      {
+       "name": "Chiefs",
+       "pos": "DEF",
+       "v": 10.74
+      },
+      {
+       "name": "Dylan Sampson",
+       "pos": "RB",
+       "v": 10.73
+      },
+      {
+       "name": "Jakobi Meyers",
+       "pos": "WR",
+       "v": 9.94
+      },
+      {
+       "name": "Devaughn Vele",
+       "pos": "WR",
+       "v": 7.56
+      },
+      {
+       "name": "Keenan Allen",
+       "pos": "WR",
+       "v": 6.44
+      },
+      {
+       "name": "Cam Skattebo",
+       "pos": "RB",
+       "v": 6.34
+      },
+      {
+       "name": "Juwan Johnson",
+       "pos": "TE",
+       "v": 6.07
       }
      ],
      "source": "assumed",
@@ -8905,7 +8900,7 @@
     {
      "slot": 9,
      "team": "Bronny James",
-     "value": 142.0,
+     "value": 146.0,
      "parts": [
       {
        "name": "Josh Allen",
@@ -8928,6 +8923,11 @@
        "v": 17.0
       },
       {
+       "name": "Bhayshul Tuten",
+       "pos": "RB",
+       "v": 13.0
+      },
+      {
        "name": "Jonah Coleman",
        "pos": "RB",
        "v": 10.0
@@ -8940,11 +8940,6 @@
       {
        "name": "Spencer Shrader",
        "pos": "K",
-       "v": 9.0
-      },
-      {
-       "name": "Bucky Irving",
-       "pos": "RB",
        "v": 9.0
       },
       {
@@ -9293,7 +9288,7 @@
     {
      "slot": 10,
      "team": "Trade the team away",
-     "value": 102.0,
+     "value": 96.0,
      "parts": [
       {
        "name": "Jakobi Meyers",
@@ -9319,11 +9314,6 @@
        "name": "Juwan Johnson",
        "pos": "TE",
        "v": 13.0
-      },
-      {
-       "name": "Trevor Lawrence",
-       "pos": "QB",
-       "v": 6.0
       },
       {
        "name": "Devaughn Vele",
@@ -9454,15 +9444,15 @@
     {
      "slot": 9,
      "team": "Bronny James",
-     "proj": 140.55,
-     "act": 142.0,
+     "proj": 132.15,
+     "act": 146.0,
      "opp": 1
     },
     {
      "slot": 10,
      "team": "Trade the team away",
-     "proj": 87.84,
-     "act": 102.0,
+     "proj": 72.06,
+     "act": 96.0,
      "opp": 4
     },
     {
